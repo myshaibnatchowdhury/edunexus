@@ -1,6 +1,8 @@
 # EduNexus — Smart Education. Better Tomorrow.
 ### Professional Enterprise School Management System
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmyshaibnatchowdhury%2Fedunexus&env=NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_ANON_KEY&project-name=edunexus)
+
 ![EduNexus Logo](/public/logo.png)
 
 EduNexus is an enterprise-grade School Management System built with **Next.js (App Router)**, **React**, **TypeScript**, **Tailwind CSS**, and **Supabase PostgreSQL**.
